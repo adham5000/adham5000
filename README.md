@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi there 
+I am a cs student who is currently working on this readme. Come back later.
 
 <!--
 **adham5000/adham5000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
