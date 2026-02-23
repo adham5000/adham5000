@@ -1,5 +1,10 @@
-## Hi there 
-I am a cs student who is currently working on this readme. Come back later.
+## About Me
+Hi! I am some who became fascinated by flash games that existed on websites in early 2000s. That fascination evolved into my interest in programming to begin with. Once I started working with Python as my starting language, I found that programming was just as enjoyable as those flash games I saw before. Figuring out what needs to be done is like a puzzle. Once I started learning it was enjoyable to see even the smallest programs work.
+
+As a current student at UIC. I am learning quite a bit about various aspects of programming from languages like Python, C, C++, Java, etc. Or concepts that apply to coding in general like memory management, algorithms, and even how to protect code from being abused. So many languages and concepts all of them help me grow to understand and appreciate the effort that goes into making anything in this digital age. 
+
+I look forward to using my knowledge to become a full stack or even front-end or back-end programmer. I have yet to make my decision on where I want to fully apply myself yet. So, I am continuing to research my options. 
+
 
 <!--
 **adham5000/adham5000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
